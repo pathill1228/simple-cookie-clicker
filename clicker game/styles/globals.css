@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+}
+
+.container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.cookie img {
+    width: 400px;
+    height: 400px;
+}
+
+.cookie {
+    border: none;
+    border-radius: 50%;
+    opacity: 1;
+    transition: opacity 0.15s;
+}
+
+.cookie :hover {
+    opacity: 0.8;
+}
+
+.cookie :active {
+    opacity: 0.5;
+}
